@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us – Build East Engineering</title>
+    <meta name="description" content="Get in touch with Build East Engineering – an ISO 9001:2015 certified and NABL accredited material testing laboratory and civil engineering consultancy – for testing services, geotechnical investigation and engineering consultancy." />
+    <meta name="keywords" content="contact Build East Engineering, material testing enquiry, geotechnical investigation quote, Silchar civil engineering" />
+    <meta property="og:title" content="Contact Build East Engineering" />
+    <meta property="og:description" content="Reach out to our ISO and NABL accredited team for testing services, quotations and technical advice." />
+    <!-- Updated Open Graph image to our new hero photograph -->
+    <meta property="og:image" content="images/hero-image.jpg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="images/logo.png" type="image/png" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav-wrapper">
+        <div class="logo">
+          <img src="images/logo.png" alt="Build East Engineering logo" />
+          <strong>Build East Engineering</strong>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="lab.html">Laboratory</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="certifications.html">Certifications</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="quote.html" class="btn btn-secondary" style="padding:0.5rem 1rem;">Get a Quote</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero" style="background-image:url('images/hero-image.jpg'); height:40vh;">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p>We look forward to hearing from you.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>Get in Touch</h2>
+        <p class="subtitle">Please fill out the form below or reach us via phone or email. We typically respond within one working day.</p>
+        <div class="cards" style="gap:2rem;">
+          <div class="card" style="flex:1;">
+            <form action="#" method="post">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone / WhatsApp</label>
+                <input type="tel" id="phone" name="phone" />
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" />
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Tell us about your project, location and required support."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+          </div>
+          <div class="card" style="flex:1;">
+            <h3>Contact Details</h3>
+            <p>Opp. Meherpur Co‑operative, Meherpur, Silchar‑15, Assam</p>
+            <p>Phone: <a href="tel:+916003633880">+91‑6003633880</a><br />Phone: <a href="tel:+918876905214">+91‑8876905214</a></p>
+            <p>Email: <a href="mailto:buildeastenggllp@gmail.com">buildeastenggllp@gmail.com</a></p>
+            <p style="margin-top:1rem;">You may also share drawings, terms of reference or soil data by email for a more focused discussion.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container footer-columns">
+        <div>
+          <h4>Build East Engineering</h4>
+          <p>Opp. Meherpur Co‑operative, Meherpur, Silchar‑15, Assam</p>
+          <p>Phone: <a href="tel:+916003633880">+91‑6003633880</a>, <a href="tel:+918876905214">+91‑8876905214</a></p>
+          <p>Email: <a href="mailto:buildeastenggllp@gmail.com">buildeastenggllp@gmail.com</a></p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Certifications</h4>
+          <p>ISO&nbsp;9001:2015 certified</p>
+          <p>NABL accredited (ISO/IEC&nbsp;17025:2017)</p>
+          <p>GSTIN: 18AAVFB4670J1ZU</p>
+          <p>MSME UAM No: AS05D0000514</p>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top:1.5rem; font-size:0.8rem;">
+        &copy; <span id="year"></span> Build East Engineering. All rights reserved.
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

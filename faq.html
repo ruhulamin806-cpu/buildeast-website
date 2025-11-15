@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FAQ – Build East Engineering</title>
+    <meta name="description" content="Frequently asked questions about Build East Engineering’s testing and consultancy services." />
+    <meta name="keywords" content="material testing FAQ, geotechnical investigation questions, civil engineering consultancy FAQ" />
+    <meta property="og:title" content="FAQ – Build East Engineering" />
+    <meta property="og:description" content="Answers to common questions about our services, NABL accredited laboratory and certifications." />
+    <!-- Updated Open Graph image to our new hero photograph -->
+    <meta property="og:image" content="images/hero-image.jpg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="images/logo.png" type="image/png" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav-wrapper">
+        <div class="logo">
+          <img src="images/logo.png" alt="Build East Engineering logo" />
+          <strong>Build East Engineering</strong>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="lab.html">Laboratory</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="certifications.html">Certifications</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="faq.html" class="active">FAQ</a></li>
+            <li><a href="quote.html" class="btn btn-secondary" style="padding:0.5rem 1rem;">Get a Quote</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero" style="background-image:url('images/hero-image.jpg'); height:40vh;">
+      <div class="container">
+        <h1>Frequently Asked Questions</h1>
+        <p>Your questions answered about our services and operations.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>General Questions</h2>
+        <div class="faq-item">
+          <h3>What types of materials do you test?</h3>
+          <p>We test soils, fine and coarse aggregates, cement, concrete, bricks, paver blocks and bituminous materials. Our laboratory is equipped to perform a wide range of physical and mechanical tests on these materials in accordance with Indian Standards.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Do you conduct geotechnical investigations?</h3>
+          <p>Yes. We undertake borehole drilling, standard penetration tests, plate load tests and pile load tests to assess subsurface conditions and provide safe bearing capacities and foundation recommendations.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Where is your laboratory located?</h3>
+          <p>Our laboratory and office are located opposite the Meherpur Co‑operative, Meherpur, Silchar‑15, Assam.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What certifications do you hold?</h3>
+          <p>We are certified to ISO 9001:2015 for our quality management system (Certificate No.&nbsp;QMS/092020/15553) and our laboratory is accredited by NABL to ISO/IEC 17025:2017 (Certificate No.&nbsp;TC‑15377). We are also registered under GST (18AAVFB4670J1ZU) and MSME (UAM No.&nbsp;AS05D0000514).</p>
+        </div>
+        <div class="faq-item">
+          <h3>Who are your clients?</h3>
+          <p>Our clients include government departments (PWD, CPWD, BSF), public sector undertakings (NRL), corporates such as Larsen &amp; Toubro, engineering consultants including Egis and Transys, and numerous contractors and private clients across Northeast India.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How can I request a quote?</h3>
+          <p>You can request a quote via our <a href="quote.html">Get a Quote</a> page or by contacting us directly via phone or email. Provide details of your project, location and required tests or design services, and we will revert with a proposal.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container footer-columns">
+        <div>
+          <h4>Build East Engineering</h4>
+          <p>Opp. Meherpur Co‑operative, Meherpur, Silchar‑15, Assam</p>
+          <p>Phone: <a href="tel:+916003633880">+91‑6003633880</a>, <a href="tel:+918876905214">+91‑8876905214</a></p>
+          <p>Email: <a href="mailto:buildeastenggllp@gmail.com">buildeastenggllp@gmail.com</a></p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Certifications</h4>
+          <p>ISO&nbsp;9001:2015 certified</p>
+          <p>NABL accredited (ISO/IEC&nbsp;17025:2017)</p>
+          <p>GSTIN: 18AAVFB4670J1ZU</p>
+          <p>MSME UAM No: AS05D0000514</p>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top:1.5rem; font-size:0.8rem;">
+        &copy; <span id="year"></span> Build East Engineering. All rights reserved.
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+      // Toggle FAQ answers
+      document.querySelectorAll('.faq-item h3').forEach(function(header) {
+        header.addEventListener('click', function() {
+          this.parentElement.classList.toggle('active');
+        });
+      });
+    </script>
+  </body>
+</html>
